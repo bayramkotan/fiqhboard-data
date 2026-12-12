@@ -9,6 +9,6 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: python -m pip install fiqhboard
+      - run: python -m pip install git+https://github.com/bayramkotan/fiqhboard   # the validator of the main branch, not only the last release
       - run: fqb validate .
       - run: python tools/fetch_sources.py --check

@@ -3,7 +3,8 @@
 The data of [fiqhboard](https://github.com/bayramkotan/fiqhboard): the four Sunni schools side by side, one
 question per row, every position in its school's own terms, with its source and its evidence.
 
-> Every position here is still a **draft**: the works are named, the volume and page are being checked.
+> Every position gives its work, the volume and page of a named edition (works.json) and the passage itself (`quote`);
+> 135 of the 136 are `reviewed` — read in the text and found to say what the cell says. For learning, not fatwa.
 
 ## Use it
 
@@ -54,8 +55,8 @@ python tools/locate.py kashshaf "النية"   # where a phrase is: volume/page 
 python tools/locate.py all "لا صلاة لمن لم يقرأ"
 ```
 
-A position becomes `reviewed` when its sentence is found in the work this way and its `vol` and `page` are filled
-in. The texts are the editions' and OpenITI's work: cite OpenITI (Romanov, Maxim, and Masoumeh Seydi, *OpenITI: A
+A position becomes `reviewed` when its sentence is found in the work this way: its `vol` (for a work in several
+volumes) and `page` are filled in and the passage goes into `quote`, as the edition prints it. The texts are the editions' and OpenITI's work: cite OpenITI (Romanov, Maxim, and Masoumeh Seydi, *OpenITI: A
 Machine-Readable Corpus of Islamicate Texts*, Zenodo, [doi:10.5281/zenodo.3082463](https://doi.org/10.5281/zenodo.3082463))
 and see the release there for its terms of use.
 
