@@ -1,0 +1,73 @@
+# fiqhboard-data
+
+The data of [fiqhboard](https://github.com/bayramkotan/fiqhboard): the four Sunni schools side by side, one
+question per row, every position in its school's own terms, with its source and its evidence.
+
+> Every position here is still a **draft**: the works are named, the volume and page are being checked.
+
+## Use it
+
+```bash
+pip install fiqhboard
+git clone https://github.com/bayramkotan/fiqhboard-data
+fqb validate fiqhboard-data
+fqb config data.folder fiqhboard-data      # the window and the command line now read this clone
+```
+
+## The format (format 1)
+
+```text
+catalog.json                 format, status, the four schools, the bases, the topic and diagram files
+works.json                   the books positions are taken from (author, death year, hijri)
+evidence.json                verses, hadith (references as in isnady: bukhari:1), reports, principles
+terms/general.json           every term: transliteration, Arabic, root, kind, a general definition, related terms
+terms/<school>.json          the terms a school uses, each with that school's own definition
+topics/<section>/<id>.json   a topic: its questions, each with the four positions
+diagrams/<id>.json           a decision diagram: one tree per school
+```
+
+## The sources (the texts themselves)
+
+`sources/` holds the full Arabic text of every work in works.json, as published by the
+[OpenITI](https://github.com/OpenITI/RELEASE) corpus (release `v2025.1.9`), unchanged: one printed edition per
+work, the one the volume and page of a position refer to. OpenITI keeps the edition's page breaks
+(`PageV02P135` closes page 135 of volume 2), so a position can be checked against its page.
+
+| Work | | Publisher | Edition | Vols | Pages | OpenITI version |
+|---|---|---|---|---|---|---|
+| `quduri` | al-Qudūrī, *al-Mukhtaṣar* | دار الكتب العلمية | الأولى، 1418ه - 1997م | 1 | 238 | [0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0428AbuHusaynQuduri/0428AbuHusaynQuduri.Mukhtasar/0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1) |
+| `hidaya` | al-Marghīnānī, *al-Hidāya* | دار احياء التراث العربي - بيروت - لبنان | — | 4 | 1,238 | [0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya.Shamela0011820-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0593BurhanDinFarghaniMarghinani/0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya/0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya.Shamela0011820-ara1) |
+| `radd` | Ibn ʿĀbidīn, *Radd al-Muḥtār* | دار الفكر-بيروت | الثانية، 1412هـ - 1992م | 6 | 4,258 | [1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/1252IbnCabidinDimashqi/1252IbnCabidinDimashqi.RaddMukhtar/1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1) |
+| `khalil` | Khalīl ibn Isḥāq, *al-Mukhtaṣar* | دار الحديث/القاهرة | الأولى، 1426هـ/2005مـ | 1 | 335 | [0767KhalilIbnIshaq.MukhtasarKhalil.Shamela0011355-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0767KhalilIbnIshaq/0767KhalilIbnIshaq.MukhtasarKhalil/0767KhalilIbnIshaq.MukhtasarKhalil.Shamela0011355-ara1) |
+| `sharh_kabir` | al-Dardīr, *al-Sharḥ al-Kabīr* | دار الفكر | — | 4 | 2,130 | [1201AhmadDardirAbuBarakat.SharhKabir.JK000193-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/1201AhmadDardirAbuBarakat/1201AhmadDardirAbuBarakat.SharhKabir/1201AhmadDardirAbuBarakat.SharhKabir.JK000193-ara1) |
+| `minhaj` | al-Nawawī, *Minhāj al-Ṭālibīn* | دار الفكر | الأولى، 1425هـ/2005م | 1 | 407 | [0676Nawawi.MinhajTalibin.Shamela0012096-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0676Nawawi/0676Nawawi.MinhajTalibin/0676Nawawi.MinhajTalibin.Shamela0012096-ara1) |
+| `tuhfa` | Ibn Ḥajar al-Haytamī, *Tuḥfat al-Muḥtāj* | المكتبة التجارية الكبرى بمصر لصاحبها مصطفى محمد | بدون طبعة | 10 | 4,675 | [0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.TuhfatMuhtaj/0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1) |
+| `umda` | Ibn Qudāma, *ʿUmdat al-Fiqh* | المكتبة العصرية | 1425هـ - 2004م | 1 | 284 | [0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatFiqh/0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1) |
+| `kashshaf` | al-Buhūtī, *Kashshāf al-Qināʿ* | دار الكتب العلمية | — | 6 | 3,211 | [1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/1051IbnYunusBuhutiHanbali/1051IbnYunusBuhutiHanbali.KashshafQinac/1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1) |
+| `bidaya` | Ibn Rushd, *Bidāyat al-Mujtahid* | دار الحديث - القاهرة | بدون طبعة | 4 | 946 | [0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.BidayatMujtahid/0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1) |
+| `mughni` | Ibn Qudāma, *al-Mughnī* | مكتبة القاهرة | بدون طبعة | 10 | 5,010 | [0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1](https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.Mughni/0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1) |
+
+```bash
+python tools/fetch_sources.py            # fetch a new or changed text (git sparse checkout: only these files)
+python tools/fetch_sources.py --check    # every text in place, byte for byte (SHA-256 in sources/sources.json)
+python tools/locate.py kashshaf "النية"   # where a phrase is: volume/page and the text around it
+python tools/locate.py all "لا صلاة لمن لم يقرأ"
+```
+
+A position becomes `reviewed` when its sentence is found in the work this way and its `vol` and `page` are filled
+in. The texts are the editions' and OpenITI's work: cite OpenITI (Romanov, Maxim, and Masoumeh Seydi, *OpenITI: A
+Machine-Readable Corpus of Islamicate Texts*, Zenodo, [doi:10.5281/zenodo.3082463](https://doi.org/10.5281/zenodo.3082463))
+and see the release there for its terms of use.
+
+## The rules (a pull request that breaks one does not pass)
+
+1. Every row is a question every school can answer; colours and agreement come only from its answer.
+2. A position uses its own school's term — terms are never mapped from one school onto another; a ruling of
+   obligation (taklīfī) is kept apart from a declaratory one (waḍʿī).
+3. The relied-upon view first, named the school's way (al-muftā bihi, al-mashhūr, al-aṣaḥḥ, al-madhhab); other
+   views under it.
+4. No ruling without a source. A position marked `reviewed` gives the work, the volume and the page.
+5. The agreement of the four schools is not ijmāʿ; ijmāʿ is given only attributed to the source that claims it.
+6. Diagrams are for learning, not fatwa.
+
+Modern works under copyright are cited, never quoted.

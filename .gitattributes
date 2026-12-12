@@ -1,0 +1,2 @@
+# the OpenITI texts: unchanged, not diffed line by line, not counted as code
+sources/** -diff linguist-vendored
