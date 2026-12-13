@@ -168,6 +168,22 @@
    "volumes": "10",
    "page_markers": 5010,
    "last_page": "10/486"
+  },
+  "siyar": {
+   "version": "0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1.mARkdown",
+   "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0748Dhahabi/0748Dhahabi.SiyarAclamNubala/0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1.mARkdown",
+   "release": "v2025.1.9",
+   "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
+   "bytes": 21905214,
+   "sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+   "title": "سير أعلام النبلاء",
+   "author": "شمس الدين أبو عبد الله محمد بن أحمد بن عثمان بن قايماز الذهبي (المتوفى: 748هـ)",
+   "editor": "مجموعة من المحققين بإشراف الشيخ شعيب الأرناؤوط",
+   "publisher": "مؤسسة الرسالة",
+   "edition": "الثالثة، 1405 هـ / 1985 م",
+   "volumes": "25 (23 ومجلدان فهارس)",
+   "page_markers": 14045,
+   "last_page": "23/383"
   }
  }
 }

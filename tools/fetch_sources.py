@@ -40,6 +40,8 @@ WORKS = {
     "kashshaf": "1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1",
     "bidaya": "0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1",
     "mughni": "0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1",
+    # the scholars: who learned from whom, where they met (the Scholars page)
+    "siyar": "0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1.mARkdown",
 }
 
 META = {  # the header fields worth keeping, as Shamela and OpenITI name them

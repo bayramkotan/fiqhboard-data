@@ -25,6 +25,7 @@ terms/general.json           every term: transliteration, Arabic, root, kind, a 
 terms/<school>.json          the terms a school uses, each with that school's own definition
 topics/<section>/<id>.json   a topic: its questions, each with the four positions
 diagrams/<id>.json           a decision diagram: one tree per school
+scholars.json                the scholars behind the schools: teachers, students, meetings, each link quoted from al-Dhahabi's Siyar
 ```
 
 ## The sources (the texts themselves)
