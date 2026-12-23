@@ -1,11 +1,11 @@
 {
  "schema": "fiqhboard-data/1",
- "built": "2026-12-23T07:10:45Z",
+ "built": "2026-12-23T20:26:51Z",
  "requires": "0.0.7",
  "files": {
   "catalog.json": {
-   "sha256": "32c2db78549817ecc37851ba552e7d26f7e325a9c2617590b17cabab7786b75f",
-   "size": 7450
+   "sha256": "c6f74a1a00f7eba5058f7edbaca5c01f1e61c850e2de228897ec197acb0baeb5",
+   "size": 7768
   },
   "topics/taharah/wudu.obligatory.json": {
    "sha256": "7cbf1cf03a3c233194dd5ad755bc7ee0631516ceef6024ad72998359f5258a60",
@@ -51,9 +51,45 @@
    "sha256": "40c279e537dbc52082ce01dbaa69ef49921b81005dca5622d10d69e99e092ec8",
    "size": 12190
   },
+  "topics/sawm/itikaf.json": {
+   "sha256": "570a2d8bb426f34e7224eca73f9009caa9de17501e36ce2a2a0c9270a0ffdf53",
+   "size": 8500
+  },
   "topics/hajj/hajj.essentials.json": {
    "sha256": "c84dab4b1d45549d8e932474f3331d571d15f7cb7fc46e4ab158a643b3623467",
    "size": 20545
+  },
+  "topics/hajj/hajj.rites.json": {
+   "sha256": "e56bdfa0d7a6da37689a81ecf88648723029266dc697c06c2cd5bd893713fb10",
+   "size": 13075
+  },
+  "topics/udhiya/udhiya.json": {
+   "sha256": "4e297828f1b1c50354e1db47bbe3929f19fa466a57216b12849d6ad3173c5810",
+   "size": 8328
+  },
+  "topics/buyu/buyu.riba.json": {
+   "sha256": "82c5f7ef0653932b4f5d8ed4e3ad0820a92124d645bee6a3835d6c8678f4fe08",
+   "size": 5539
+  },
+  "topics/nikah/nikah.contract.json": {
+   "sha256": "711656657c7390bc3898e5803acfc6e99bf2e87b6d23eb9ae32a06f6197d0357",
+   "size": 12286
+  },
+  "topics/talaq/talaq.raja_idda.json": {
+   "sha256": "2380cad9752e40b9a3016b9f0116b41df8214d3af3bb4f61934df415ea28bc88",
+   "size": 8985
+  },
+  "topics/faraid/faraid.grandfather.json": {
+   "sha256": "40c4ce7947778e8cdb23f8e56a3f56a07195046620964185a8adebd69b0f5b5e",
+   "size": 5104
+  },
+  "topics/jinayat/jinayat.qisas.json": {
+   "sha256": "9148c959a2552c57d4b18093c64a3f93c732bf8253bd562125ee1cdbc84c5080",
+   "size": 4917
+  },
+  "topics/hudud/hudud.wine.json": {
+   "sha256": "a785e8093da2a2d7c7e23661a3062b42288189510157c58a2d62ef0e068755fa",
+   "size": 5569
   },
   "diagrams/sahw.json": {
    "sha256": "b2782d514294a93b2fee8b9d88364af70db361744804e45fda7317f1c8a12eb8",
@@ -72,8 +108,8 @@
    "size": 4033
   },
   "evidence.json": {
-   "sha256": "40bd0f2023c58cdb3a34b9f34378f00c17f32779847f3ff915a1042c13c2b04a",
-   "size": 26585
+   "sha256": "f10523da2d33dbb8db43defa17117b3b566db50b58b59b3c5e50d7d729329681",
+   "size": 32391
   },
   "terms/general.json": {
    "sha256": "6d1b535a9e8a4ced4296bf40dd2cfa4d782058d3f268ef18233a9ba202f464a7",
