@@ -1,11 +1,19 @@
 {
  "schema": "fiqhboard-data/1",
- "built": "2026-12-23T20:26:51Z",
+ "built": "2026-12-23T21:10:03Z",
  "requires": "0.0.7",
  "files": {
   "catalog.json": {
-   "sha256": "c6f74a1a00f7eba5058f7edbaca5c01f1e61c850e2de228897ec197acb0baeb5",
-   "size": 7768
+   "sha256": "f1b803d11c305a61b04f718ca25812bc3df423b097a6805a99225b2024283a8a",
+   "size": 9049
+  },
+  "topics/taharah/water.json": {
+   "sha256": "2bef22e7ceb9d1bf45f7cc3d0be8c460b2a1997da0c2bba0646778056abc8315",
+   "size": 13539
+  },
+  "topics/taharah/najasa.json": {
+   "sha256": "c86b9217fc698de39540e043cce5eab12cf87907275742fe4c305f735434501c",
+   "size": 14037
   },
   "topics/taharah/wudu.obligatory.json": {
    "sha256": "7cbf1cf03a3c233194dd5ad755bc7ee0631516ceef6024ad72998359f5258a60",
@@ -27,13 +35,65 @@
    "sha256": "1785041c1c1d7840fb34ca22b8ad1e1559a43f2d242d1fbff919851ce31107ad",
    "size": 14140
   },
+  "topics/taharah/hayd.json": {
+   "sha256": "64ce1a67a218772f86c456b02757018ab2fb8845182b281b8b636d4f3c5a0a08",
+   "size": 12258
+  },
+  "topics/salat/salat.times.json": {
+   "sha256": "fe279bb787736cf2965f910a455dd84c099ae2b7ea8491d1f68661ba2a430348",
+   "size": 8724
+  },
+  "topics/salat/salat.adhan.json": {
+   "sha256": "a97873f4d545abb00fbb965ba0ede832558cd5d43ccd3b89c6e31a1c04a4b768",
+   "size": 10037
+  },
   "topics/salat/salat.recitation.json": {
    "sha256": "15732a8f0891aeea06c20f8ec07c6bb71af4ff0ba4baf30323c2367e692dd0d7",
    "size": 21262
   },
+  "topics/salat/salat.acts.json": {
+   "sha256": "e2b90fd50fec6db9d57d412978e3126566f652bef149ff2e9a9f75745d7abb66",
+   "size": 14678
+  },
+  "topics/salat/salat.witr.json": {
+   "sha256": "fb122ea01b7812f1362c375e745c34eb51de09819487ced60db273f6fa3cb298",
+   "size": 12938
+  },
+  "topics/salat/salat.sahw.json": {
+   "sha256": "08c0ef8627ad75919c6f2b8feee85cd78d0ece456e392c730cd552109d7b9358",
+   "size": 4697
+  },
+  "topics/salat/salat.jamaa.json": {
+   "sha256": "ce2c3f775dacb096b3c7a5d44205eb5cc94b838b28da6a0036f1c7347f565497",
+   "size": 8013
+  },
+  "topics/salat/salat.imama.json": {
+   "sha256": "c9e1157b1ffb04de8cf3b09ff4c3975aabb08e5ea86d378b13b383e7a91559cc",
+   "size": 4100
+  },
+  "topics/salat/salat.travel.json": {
+   "sha256": "67afff521df9281a57d7cd2bef81d413757d2b921da91728dc5ac3817a854896",
+   "size": 10968
+  },
+  "topics/salat/salat.jumua.json": {
+   "sha256": "25b210c0a6b3d823e60ea880858598c43418ca23f7003e48d405adf2ed03ef64",
+   "size": 3943
+  },
+  "topics/salat/salat.janaza.json": {
+   "sha256": "d06c7911da3b16f32abbf61a8231787e5643e26ffc721e9a055f63b7d61b5c04",
+   "size": 8235
+  },
+  "topics/salat/salat.abandon.json": {
+   "sha256": "31df1d719720b64f0b30bd7d234bfa0d7e514e85db67ee14d8f48433f063e8a0",
+   "size": 4362
+  },
   "topics/zakat/zakat.wealth.json": {
    "sha256": "5c90019c718811839b317035e80fd96fb8abddaf19b0cf5175566e9e81b21309",
    "size": 17888
+  },
+  "topics/zakat/zakat.crops.json": {
+   "sha256": "5f90bc5dab342c2a617d072584bf2d1c972c613baf655fe0f9c8f47599f735f1",
+   "size": 11990
   },
   "topics/zakat/zakat.giving.json": {
    "sha256": "d1ab94e404e6b35f6c1b41db9b1f7528daaad01185d3b187a47fdf82299f451f",
@@ -63,33 +123,125 @@
    "sha256": "e56bdfa0d7a6da37689a81ecf88648723029266dc697c06c2cd5bd893713fb10",
    "size": 13075
   },
+  "topics/hajj/hajj.penalties.json": {
+   "sha256": "a8e38187f9611b83e1befa3432e2c6747b9ceda9ee3a55359343bb29a3197d83",
+   "size": 9853
+  },
   "topics/udhiya/udhiya.json": {
    "sha256": "4e297828f1b1c50354e1db47bbe3929f19fa466a57216b12849d6ad3173c5810",
    "size": 8328
+  },
+  "topics/ayman/ayman.json": {
+   "sha256": "d34cee909e9b2e4d8bd235c2c65ee7154c846a29288ec235cc7cf6f14e97a888",
+   "size": 7959
+  },
+  "topics/sayd/food.json": {
+   "sha256": "2fac1df02875c4f973b891c0afea933c74e07964ead8a0685c9751e105393f9f",
+   "size": 10755
+  },
+  "topics/sayd/hunting.json": {
+   "sha256": "81f1b37848be45d6dfb26d07afcc0b473db0fc4676a9e3e8230229275accd9d7",
+   "size": 3922
+  },
+  "topics/buyu/buyu.contract.json": {
+   "sha256": "604fa3b72095ab2d322267e90438f6bca14a81ee38c1afbbf0b8b8d4dfe3235a",
+   "size": 7619
   },
   "topics/buyu/buyu.riba.json": {
    "sha256": "82c5f7ef0653932b4f5d8ed4e3ad0820a92124d645bee6a3835d6c8678f4fe08",
    "size": 5539
   },
+  "topics/buyu/buyu.salam.json": {
+   "sha256": "c94734169d5203b13eec25dfcdf57297a8f719b552b5f016b6fa3be53c4abd22",
+   "size": 7316
+  },
+  "topics/buyu/buyu.shufa.json": {
+   "sha256": "53ddce38e102ef9acecd4607e6f856a27f43a5f072c1a6e023b234a8b21503bf",
+   "size": 4095
+  },
+  "topics/buyu/buyu.partnership.json": {
+   "sha256": "22bea4a255a75cffa2f3dd3e5ed775c08a14974056dd2c86034cebe2b7c0245e",
+   "size": 4977
+  },
+  "topics/buyu/buyu.hiba.json": {
+   "sha256": "000111937c082da8b7402073a80d1114830302c91b4333ce3bc062be5ed65607",
+   "size": 4828
+  },
+  "topics/buyu/buyu.trusts.json": {
+   "sha256": "a2b37aa248ef93ce6099c8c60f14fd7ffb48d496c6845019430318cd2547e3dd",
+   "size": 11091
+  },
+  "topics/buyu/buyu.lukata.json": {
+   "sha256": "eb12252a9f4934d7a5052f65ea7391a8fe5a1040d13f0528426e5984b04a0a72",
+   "size": 4380
+  },
+  "topics/buyu/buyu.ihya.json": {
+   "sha256": "b122dec3291100ee1442cc42a648e4d3eb8ad53da8754b39ce230cee54bed1e8",
+   "size": 4594
+  },
   "topics/nikah/nikah.contract.json": {
    "sha256": "711656657c7390bc3898e5803acfc6e99bf2e87b6d23eb9ae32a06f6197d0357",
    "size": 12286
+  },
+  "topics/nikah/nikah.mahr.json": {
+   "sha256": "0fe6baf81b6aabebc2ba2ef68f8457509338ce3509543da391715c4fce8cfc0e",
+   "size": 4120
+  },
+  "topics/nikah/nikah.rada.json": {
+   "sha256": "8d7316595c6abc5f32f6e7924d182efc18462f9d5253d64678c0bf6a4a43c6e9",
+   "size": 4192
+  },
+  "topics/talaq/talaq.words.json": {
+   "sha256": "e9db9e30092ac729202c194348897db07248021d2b864019e606bd829baec2d1",
+   "size": 7622
   },
   "topics/talaq/talaq.raja_idda.json": {
    "sha256": "2380cad9752e40b9a3016b9f0116b41df8214d3af3bb4f61934df415ea28bc88",
    "size": 8985
   },
+  "topics/talaq/talaq.lian.json": {
+   "sha256": "d2878d4f896c9432c7b8e99e89169f5c4a4d54e1d920c13f3cd6004654234e27",
+   "size": 4430
+  },
   "topics/faraid/faraid.grandfather.json": {
    "sha256": "40c4ce7947778e8cdb23f8e56a3f56a07195046620964185a8adebd69b0f5b5e",
    "size": 5104
+  },
+  "topics/faraid/faraid.radd.json": {
+   "sha256": "a212aaa07b9bcd82960883de4e7a5dd8cdc48f6ef495d386516ec68fc6f4dd11",
+   "size": 12418
   },
   "topics/jinayat/jinayat.qisas.json": {
    "sha256": "9148c959a2552c57d4b18093c64a3f93c732bf8253bd562125ee1cdbc84c5080",
    "size": 4917
   },
+  "topics/jinayat/jinayat.diya.json": {
+   "sha256": "e77a9f28e81d0f27411a0f5dad2cfc435aaa2469f108a3d382ed677b408356e1",
+   "size": 4042
+  },
+  "topics/hudud/hudud.zina.json": {
+   "sha256": "fc398b5ba01031abf3512703f64dcc5afdd46fe96ac7f05831e445af25aee57f",
+   "size": 4502
+  },
+  "topics/hudud/hudud.theft.json": {
+   "sha256": "f1bced81e208c71ca9deb3b84cd4c561458466a5e483794888f7d9eddacc0ebe",
+   "size": 4102
+  },
   "topics/hudud/hudud.wine.json": {
    "sha256": "a785e8093da2a2d7c7e23661a3062b42288189510157c58a2d62ef0e068755fa",
    "size": 5569
+  },
+  "topics/hudud/hudud.ridda.json": {
+   "sha256": "13de407818c7003ca95d226a9f854b4b8d5f2b05103a82286d1189a5a00e0e9e",
+   "size": 4138
+  },
+  "topics/qada/qada.json": {
+   "sha256": "2cb94f607d7a2502d5f477bb7910d7622ea6750bfa167558f82d5110386ba2ab",
+   "size": 4579
+  },
+  "topics/siyar/siyar.json": {
+   "sha256": "0df2009eb44446d2d1ee3c24427f80da65f0028c1f5e2ce794ca2efa368f9d6f",
+   "size": 4441
   },
   "diagrams/sahw.json": {
    "sha256": "b2782d514294a93b2fee8b9d88364af70db361744804e45fda7317f1c8a12eb8",
@@ -108,8 +260,8 @@
    "size": 4033
   },
   "evidence.json": {
-   "sha256": "f10523da2d33dbb8db43defa17117b3b566db50b58b59b3c5e50d7d729329681",
-   "size": 32391
+   "sha256": "34f9a5568da36dabd936119b621808930c1cb5cbd0c2baa4bd21f429da0619c0",
+   "size": 54405
   },
   "terms/general.json": {
    "sha256": "6d1b535a9e8a4ced4296bf40dd2cfa4d782058d3f268ef18233a9ba202f464a7",
