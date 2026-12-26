@@ -1,11 +1,11 @@
 {
  "schema": "fiqhboard-data/1",
- "built": "2026-12-25T18:11:34Z",
+ "built": "2026-12-25T22:35:59Z",
  "requires": "0.0.7",
  "files": {
   "catalog.json": {
-   "sha256": "3690c6d73f4a02a70ab2683e6ee29f13820128d85d9ceb278ef374e5d6554def",
-   "size": 10196
+   "sha256": "312715474503b6448b1c486f138590185a7719dc78d9096caec8a665b30751ef",
+   "size": 10339
   },
   "topics/taharah/water.json": {
    "sha256": "2bef22e7ceb9d1bf45f7cc3d0be8c460b2a1997da0c2bba0646778056abc8315",
@@ -63,6 +63,10 @@
    "sha256": "796f2a830766440396eaef83b0f50a22bc1926d86f660d099903282d911cd0df",
    "size": 46732
   },
+  "topics/salat/salat.invalidators.json": {
+   "sha256": "d6ef24d063beccfedf868b449676146b472132aeb040da9c36e41af20e52475c",
+   "size": 13000
+  },
   "topics/salat/salat.witr.json": {
    "sha256": "aad16336a604a42fe1d096dbfdf9941456dabcba28f1e7b32e890fdea0b6d935",
    "size": 24173
@@ -102,6 +106,10 @@
   "topics/salat/salat.tilawa.json": {
    "sha256": "f8c13e3e5b1e0975234204e79129e951a1e4e51582e1472f027fea0cc9b92298",
    "size": 13645
+  },
+  "topics/salat/salat.washing.json": {
+   "sha256": "de4c67fbc3b8d73d79edc5d27c75f03798fe1bd1a0f619e522beec5430e76c3d",
+   "size": 17333
   },
   "topics/salat/salat.janaza.json": {
    "sha256": "c568d50991c57b670c1244b369ee6f03b55ba2549e62a82686987aacd696201e",
@@ -175,6 +183,10 @@
    "sha256": "61b47bebe5f2071bead59f4465c746d712472f55f20449007ef97e3297fe0d35",
    "size": 27901
   },
+  "topics/sayd/slaughter.json": {
+   "sha256": "da71707ec23e0873aa0b6f130f4aaffbad82d0d2506eea28cfd0c3a4d4dec03a",
+   "size": 12649
+  },
   "topics/sayd/hunting.json": {
    "sha256": "81f1b37848be45d6dfb26d07afcc0b473db0fc4676a9e3e8230229275accd9d7",
    "size": 3922
@@ -214,6 +226,10 @@
   "topics/buyu/buyu.hiba.json": {
    "sha256": "bb97c8c60eeaf0db388769d6bb75499a8df03884f0badb6437c90a0326c74fdd",
    "size": 15682
+  },
+  "topics/buyu/buyu.waqf.json": {
+   "sha256": "74ca198dda693604df909f3af9236e05fcefd1097ca1ab3cb6e8c0e6fec40228",
+   "size": 18029
   },
   "topics/buyu/buyu.ijara.json": {
    "sha256": "466c273fcda764110b0566f193ddf1c451d4bbf6555278518c79017d616332c6",
@@ -324,8 +340,8 @@
    "size": 28023
   },
   "topics/jinayat/jinayat.diya.json": {
-   "sha256": "c00bcb694779ab00d0cf689913865c8ad92742700fc2d71012f428f83fef01b6",
-   "size": 8504
+   "sha256": "b4880cbfd6703842c52b014ec8ec9836d45a9d26ede8aeae5924b715c78ea85b",
+   "size": 13896
   },
   "topics/jinayat/jinayat.qasama.json": {
    "sha256": "86aff630655f96d9e57668cfa0614846bdec38f81e6eab875772a8a57d5048ca",
