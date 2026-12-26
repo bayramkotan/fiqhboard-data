@@ -1,11 +1,11 @@
 {
  "schema": "fiqhboard-data/1",
- "built": "2026-12-25T22:35:59Z",
+ "built": "2026-12-26T08:37:07Z",
  "requires": "0.0.7",
  "files": {
   "catalog.json": {
-   "sha256": "312715474503b6448b1c486f138590185a7719dc78d9096caec8a665b30751ef",
-   "size": 10339
+   "sha256": "75831b5070c0d4db4483912d0619d12c1a1ad611e8eabf3f6df03f62856165ff",
+   "size": 10406
   },
   "topics/taharah/water.json": {
    "sha256": "2bef22e7ceb9d1bf45f7cc3d0be8c460b2a1997da0c2bba0646778056abc8315",
@@ -28,8 +28,8 @@
    "size": 17451
   },
   "topics/taharah/ghusl.obligatory.json": {
-   "sha256": "1fd272c4ad92b4fde7ff134089678fd01a945439b3e582432c5aa3ac0e0c3320",
-   "size": 12730
+   "sha256": "385d05683e1b65d5f2c079a55fcf162f95374682811eecccd5a61a719a26b079",
+   "size": 22665
   },
   "topics/taharah/khuff.wiping.json": {
    "sha256": "6fff55bac5172b58e8fc431b879e2ad3faba2f1a78f93f1b121ec9ef215586f0",
@@ -44,8 +44,8 @@
    "size": 23393
   },
   "topics/salat/salat.conditions.json": {
-   "sha256": "f7322c225e2d42aa34d9e6c6a1b1257c43eff19ae72b3868ea5899353d32fc29",
-   "size": 25442
+   "sha256": "147cde68a498a9d43f420b3528acbb6e4bb53fa155d830270f4d74ef620ea1c5",
+   "size": 30933
   },
   "topics/salat/salat.times.json": {
    "sha256": "f2e70d517ed955fa851fe1a8cda7c59b3997804550f12ee9f41aa2a24aa167db",
@@ -90,6 +90,10 @@
   "topics/salat/salat.travel.json": {
    "sha256": "9e5f27ab116f13f8493b132ed792a045a20b5b97782d953d776628843ffe1343",
    "size": 19006
+  },
+  "topics/salat/salat.sick.json": {
+   "sha256": "0913b6c4be54050404ceb52395df66195a126cb00f5e466e86e4b677c9f2db8c",
+   "size": 14508
   },
   "topics/salat/salat.jumua.json": {
    "sha256": "740ec24137a68acf11aa89db7e439521b3362a9b57bbe64530c8389f8dc1980e",
@@ -140,8 +144,8 @@
    "size": 17469
   },
   "topics/sawm/sawm.breaking.json": {
-   "sha256": "d2db5b282d58d329ba75c755c231a5b6a5ec96b7d0b81812ca464bedbbf5de78",
-   "size": 24995
+   "sha256": "60deba4ed2930d3600bc8148b6d9e556a1398f941be4b6d65ed243504906a701",
+   "size": 30615
   },
   "topics/sawm/sawm.makeup.json": {
    "sha256": "2163b94c2988414dea3b57591f8fad4a2c641eec863fccf884f5c002958ff2a7",
@@ -155,9 +159,13 @@
    "sha256": "eade9c33eb11b8fd91d04816bf114033a03c55089369c181546e2f4b9637bc95",
    "size": 24482
   },
+  "topics/hajj/hajj.ihram.json": {
+   "sha256": "0449bdffce48198e78f8cac8431e97a8c581743ba242ba233855d51ff3d10253",
+   "size": 13880
+  },
   "topics/hajj/hajj.rites.json": {
-   "sha256": "e65dd5094ce4830b79522232a2da766b10e362731431f0f0a38b73c715079e2f",
-   "size": 27402
+   "sha256": "32660c2175681402e75ce91c92d5fe82ba8a4482f98cf4ea1601be463a447bbd",
+   "size": 32684
   },
   "topics/hajj/hajj.penalties.json": {
    "sha256": "a8e38187f9611b83e1befa3432e2c6747b9ceda9ee3a55359343bb29a3197d83",
