@@ -1,31 +1,37 @@
-"""The texts the positions are taken from, fetched from OpenITI into sources/ — pinned, checked, reproducible.
+"""The texts the positions are taken from, fetched from the Open Islamic Repo into sources/ — pinned, checked,
+reproducible.
 
     python tools/fetch_sources.py            fetch what sources/sources.json does not have yet (or has changed)
     python tools/fetch_sources.py --check    every text is there and has the hash written in sources.json
     python tools/fetch_sources.py --all      fetch every text again
+    python tools/fetch_sources.py --relink   record where each text already here lives in the Open Islamic Repo,
+                                             after checking that the repo holds the same bytes (its catalog's SHA-256)
 
-Each work in works.json is mapped below to one OpenITI version: the printed edition the volume and page of a
-position refer to. The texts come from the OpenITI release named in RELEASE (github.com/OpenITI/RELEASE, a git
-tag), with git's sparse checkout, so only these files are downloaded, never the 10 GB corpus. They are written to
-sources/<work>/ unchanged (OpenITI mARkdown: "PageV02P135" closes page 135 of volume 2), with their metadata file,
-and sources/sources.json records where each came from, its edition and its SHA-256.
+Each work in works.json is mapped below to one text: the printed edition the volume and page of a position refer to.
+The texts come from the Open Islamic Repo (github.com/openislamicrepo/openislamicrepo, openislamicrepo.com), which
+keeps every text it gathers byte for byte under text/<source>/<death year>/<file>, with where it was taken from; the
+files below came there from OpenITI's release v2025.1.9. They are downloaded at a pinned commit of the repo, so a
+fetch is reproducible; if the Open Islamic Repo cannot be reached, OpenITI's own release is asked instead. They are
+written to sources/<work>/ unchanged (mARkdown: "PageV02P135" closes page 135 of volume 2), and sources/sources.json
+records each one's Open Islamic Repo id, file and commit, its first source, its edition and its SHA-256.
 
-Needs git. Run from the root of fiqhboard-data.
+Run from the root of fiqhboard-data.
 """
 
 import hashlib
 import json
 import re
-import shutil
 import subprocess
 import sys
-import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "sources"
-REPO = "https://github.com/OpenITI/RELEASE"
+REPO = "https://github.com/OpenITI/RELEASE"          # the first source of the texts, asked only as a fallback
 RELEASE = "v2025.1.9"
+OIR = "https://github.com/openislamicrepo/openislamicrepo"
+OIR_RAW = "https://raw.githubusercontent.com/openislamicrepo/openislamicrepo"
+OIR_INDEX = OIR + "/releases/latest/download/index.json"
 
 # work id (works.json) → the OpenITI version whose printed edition the positions cite
 WORKS = {
@@ -49,6 +55,28 @@ META = {  # the header fields worth keeping, as Shamela and OpenITI name them
     "title": ("020.BookTITLE", "الكتاب"), "author": ("010.AuthorNAME", "المؤلف"), "editor": ("040.EdEDITOR", "المحقق"),
     "publisher": ("043.EdPUBLISHER", "الناشر"), "edition": ("041.EdNUMBER", "الطبعة"), "volumes": ("022.BookVOLS", "عدد الأجزاء"),
 }
+
+
+def oir_path(version: str) -> str:
+    """Where the Open Islamic Repo keeps an OpenITI text: text/openiti/<death year>/<file>."""
+    file = version.removesuffix(".mARkdown")
+    return f"text/openiti/{file[:4]}/{file}"
+
+
+def oir_commit() -> str:
+    out = subprocess.run(["git", "ls-remote", OIR, "HEAD"], capture_output=True, text=True, check=True).stdout
+    return out.split()[0]
+
+
+def get(url: str) -> bytes:
+    import urllib.request
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "fiqhboard-data"}), timeout=120) as r:
+        return r.read()
+
+
+def oir_record(version: str, commit: str) -> dict:
+    path = oir_path(version)
+    return {"oir_text": f"{OIR}/blob/{commit}/{path}", "oir_commit": commit}
 
 
 def path_of(version: str) -> str:
@@ -114,6 +142,35 @@ def oir_of(work: str) -> dict:
     return {k: w[k] for k in ("oir", "oir_url") if w.get(k)}
 
 
+def relink() -> int:
+    """Record the Open Islamic Repo file and commit of every text already here, once the repo's catalog shows it
+    holds the same bytes."""
+    m = manifest()
+    index = json.loads(get(OIR_INDEX))
+    sums = {x.get("path"): x.get("checksum_sha256") for r in index for x in r.get("sources", [])}
+    commit = oir_commit()
+    bad = 0
+    for work, e in m["works"].items():
+        path = oir_path(e["version"])
+        if sums.get(path) != e.get("sha256"):
+            print(f"  {work}: the Open Islamic Repo does not hold the same text at {path}")
+            bad += 1
+            continue
+        keep = {k: v for k, v in e.items() if k not in ("oir_text", "oir_commit")}
+        ordered = {}
+        for k, v in keep.items():
+            ordered[k] = v
+            if k == "oir_url":
+                ordered.update(oir_record(e["version"], commit))
+        if "oir_text" not in ordered:
+            ordered.update(oir_record(e["version"], commit))
+        m["works"][work] = ordered
+        print(f"  {work:<12} {path}")
+    (OUT / "sources.json").write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"wrote sources/sources.json ({len(m['works']) - bad} of {len(m['works'])} texts in the Open Islamic Repo)")
+    return 1 if bad else 0
+
+
 def fetch(everything: bool) -> int:
     m = manifest()
     todo = {w: v for w, v in WORKS.items()
@@ -121,36 +178,27 @@ def fetch(everything: bool) -> int:
     if not todo:
         print("every text is already here: python tools/fetch_sources.py --check")
         return 0
-    with tempfile.TemporaryDirectory() as tmp:
-        clone = Path(tmp) / "openiti"
-        print(f"OpenITI {RELEASE}: {len(todo)} text(s), sparse checkout …")
-        subprocess.run(["git", "clone", "--quiet", "--depth", "1", "--filter=blob:none", "--no-checkout",
-                        "--branch", RELEASE, REPO, str(clone)], check=True)
-        wanted = [p for v in todo.values() for p in (path_of(v), path_of(v) + ".yml")]
-        subprocess.run(["git", "-C", str(clone), "sparse-checkout", "set", "--no-cone", *wanted], check=True)
-        subprocess.run(["git", "-C", str(clone), "checkout", "--quiet"], check=True)
-        commit = subprocess.run(["git", "-C", str(clone), "rev-parse", "HEAD"], capture_output=True, text=True,
-                                check=True).stdout.strip()
-        for work, version in todo.items():
-            src = clone / path_of(version)
-            if not src.is_file():
-                print(f"{work}: {version} is not in {RELEASE}", file=sys.stderr)
-                return 1
-            (OUT / work).mkdir(parents=True, exist_ok=True)
-            for old in (OUT / work).iterdir():                  # a version replaced by another goes
-                if not old.name.startswith(version):
-                    old.unlink()
-            dst = OUT / work / version
-            shutil.copyfile(src, dst)
-            if (clone / (path_of(version) + ".yml")).is_file():
-                shutil.copyfile(clone / (path_of(version) + ".yml"), OUT / work / (version + ".yml"))
-            text = dst.read_text(encoding="utf-8-sig")
-            m["works"][work] = {"version": version, "openiti": f"{REPO}/tree/{RELEASE}/{path_of(version)}",
-                                **oir_of(work), "release": RELEASE, "commit": commit, "bytes": dst.stat().st_size,
-                                "sha256": sha256(dst), **edition(text)}
-            e = m["works"][work]
-            print(f"  {work:<12} {e.get('publisher', '?')[:40]:<40} {e['page_markers']:>6} pages  "
-                  f"{e['bytes'] // 1024:>6} KB")
+    commit = oir_commit()
+    print(f"Open Islamic Repo {commit[:10]}: {len(todo)} text(s) …")
+    for work, version in todo.items():
+        try:
+            body, via = get(f"{OIR_RAW}/{commit}/{oir_path(version)}"), "oir"
+        except OSError as e:                                    # the repo cannot be reached: OpenITI's own release
+            print(f"  {work}: Open Islamic Repo: {e}; asking OpenITI", file=sys.stderr)
+            body, via = get(f"https://raw.githubusercontent.com/OpenITI/RELEASE/{RELEASE}/{path_of(version)}"), "openiti"
+        (OUT / work).mkdir(parents=True, exist_ok=True)
+        for old in (OUT / work).iterdir():                      # a version replaced by another goes
+            if not old.name.startswith(version):
+                old.unlink()
+        dst = OUT / work / version
+        dst.write_bytes(body)
+        text = body.decode("utf-8-sig")
+        m["works"][work] = {"version": version, **oir_of(work), **(oir_record(version, commit) if via == "oir" else {}),
+                            "openiti": f"{REPO}/tree/{RELEASE}/{path_of(version)}", "release": RELEASE,
+                            "bytes": dst.stat().st_size, "sha256": sha256(dst), **edition(text)}
+        e = m["works"][work]
+        print(f"  {work:<12} {e.get('publisher', '?')[:40]:<40} {e['page_markers']:>6} pages  "
+              f"{e['bytes'] // 1024:>6} KB  ({via})")
     m["release"] = RELEASE
     m["works"] = {w: m["works"][w] for w in WORKS if w in m["works"]}
     (OUT / "sources.json").write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -159,4 +207,4 @@ def fetch(everything: bool) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(check() if "--check" in sys.argv else fetch("--all" in sys.argv))
+    sys.exit(check() if "--check" in sys.argv else relink() if "--relink" in sys.argv else fetch("--all" in sys.argv))
