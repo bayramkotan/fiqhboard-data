@@ -40,6 +40,7 @@ WORKS = {
     "kashshaf": "1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1",
     "bidaya": "0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1",
     "mughni": "0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1",
+    "kharashi": "1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.Shamela0000091-ara1",
     # the scholars: who learned from whom, where they met (the Scholars page)
     "siyar": "0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1.mARkdown",
 }
@@ -102,6 +103,17 @@ def check() -> int:
     return 1 if bad else 0
 
 
+def oir_of(work: str) -> dict:
+    """The work's Open Islamic Repo id and page (openislamicrepo.com), as works.json (or, for the Siyar,
+    scholars.json) gives them; {} when it has none."""
+    root = OUT.parent
+    records = json.loads((root / "works.json").read_text(encoding="utf-8"))
+    if (root / "scholars.json").is_file():
+        records.append(json.loads((root / "scholars.json").read_text(encoding="utf-8")).get("work") or {})
+    w = next((r for r in records if r.get("id") == work), {})
+    return {k: w[k] for k in ("oir", "oir_url") if w.get(k)}
+
+
 def fetch(everything: bool) -> int:
     m = manifest()
     todo = {w: v for w, v in WORKS.items()
@@ -134,7 +146,7 @@ def fetch(everything: bool) -> int:
                 shutil.copyfile(clone / (path_of(version) + ".yml"), OUT / work / (version + ".yml"))
             text = dst.read_text(encoding="utf-8-sig")
             m["works"][work] = {"version": version, "openiti": f"{REPO}/tree/{RELEASE}/{path_of(version)}",
-                                "release": RELEASE, "commit": commit, "bytes": dst.stat().st_size,
+                                **oir_of(work), "release": RELEASE, "commit": commit, "bytes": dst.stat().st_size,
                                 "sha256": sha256(dst), **edition(text)}
             e = m["works"][work]
             print(f"  {work:<12} {e.get('publisher', '?')[:40]:<40} {e['page_markers']:>6} pages  "

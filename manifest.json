@@ -1,11 +1,11 @@
 {
  "schema": "fiqhboard-data/1",
- "built": "2026-12-29T21:21:15Z",
+ "built": "2026-12-29T21:43:45Z",
  "requires": "0.0.21",
  "files": {
   "catalog.json": {
-   "sha256": "7bfc36a5f3d9ccf8a9e81588923dc47d632de4b9b05ea1497f9cc793feb315d9",
-   "size": 10479
+   "sha256": "c124ca8ab17b8f9e676780e93268ac9c4fa5d28666236632ad16bab62e238521",
+   "size": 10440
   },
   "topics/taharah/water.json": {
    "sha256": "2bef22e7ceb9d1bf45f7cc3d0be8c460b2a1997da0c2bba0646778056abc8315",
@@ -96,8 +96,8 @@
    "size": 14508
   },
   "topics/salat/salat.jumua.json": {
-   "sha256": "4c7925246460438ad85714f2e9685c35e94eacacae5ade53e7b157ff5ce7f327",
-   "size": 24387
+   "sha256": "740ec24137a68acf11aa89db7e439521b3362a9b57bbe64530c8389f8dc1980e",
+   "size": 19348
   },
   "topics/salat/salat.makeup.json": {
    "sha256": "df017916c8cbd7b2cc53949f5e8b4a012910fedb076612bbe12d38d710f4ea7c",
@@ -126,10 +126,6 @@
   "topics/zakat/zakat.wealth.json": {
    "sha256": "d1ae82d6132e20b8228693d0ca672337d53ba51706a9e478ee08c56d9cf98246",
    "size": 30455
-  },
-  "topics/zakat/zakat.livestock.json": {
-   "sha256": "22d4315a96c0fc1a5ad73adf93e97311d3b8b0ea8d353502b0f95d8b51a3723a",
-   "size": 11098
   },
   "topics/zakat/zakat.trade.json": {
    "sha256": "bd2c00fe7588b4136029abd312e54889344cf682233bbfb5695be4a7b962febe",
@@ -180,8 +176,8 @@
    "size": 23993
   },
   "topics/udhiya/aqiqa.json": {
-   "sha256": "b2814db93d9357575d9c50e93810113f4ff6e81c52cbed88fc1af56802ad507a",
-   "size": 7352
+   "sha256": "0cb6675fed14aed512bb3cec978a6aad935a27e26feedca1a8a1b12c073bd4e5",
+   "size": 12542
   },
   "topics/ayman/ayman.json": {
    "sha256": "8d8e49bfbeee8d8e60d36deb2bc1b50144d2d76d7d9f4bc20f2e4137cf032c5e",
@@ -212,8 +208,8 @@
    "size": 3973
   },
   "topics/buyu/buyu.riba.json": {
-   "sha256": "e2fe145ce674050d160db9d588b5e4c27a758a1bbecf4087de179a1444871754",
-   "size": 26924
+   "sha256": "13ad06fe23450982b4fe4e66ed186c9af84abcbd89297513b3e84ad81f2ce780",
+   "size": 34192
   },
   "topics/buyu/buyu.salam.json": {
    "sha256": "c94734169d5203b13eec25dfcdf57297a8f719b552b5f016b6fa3be53c4abd22",
@@ -420,8 +416,8 @@
    "size": 134638
   },
   "works.json": {
-   "sha256": "77eeeb53d89134d6936f8386b525cb2df7e333958d1fc75de953c260ac43d1f8",
-   "size": 4891
+   "sha256": "109837352f677764783fa9ea226b89e81a306ea789e53b0dbffd4e270af6dc05",
+   "size": 5343
   },
   "evidence.json": {
    "sha256": "485a4ca6e47e9619b96a951f7b4c3b9f64c450d4c377360232c5f7701bcbba08",

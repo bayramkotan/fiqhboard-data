@@ -4,6 +4,8 @@
   "quduri": {
    "version": "0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0428AbuHusaynQuduri/0428AbuHusaynQuduri.Mukhtasar/0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1",
+   "oir": "oir-000053",
+   "oir_url": "https://openislamicrepo.com/oir-000053",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 408768,
@@ -20,6 +22,8 @@
   "hidaya": {
    "version": "0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya.Shamela0011820-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0593BurhanDinFarghaniMarghinani/0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya/0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya.Shamela0011820-ara1",
+   "oir": "oir-000074",
+   "oir_url": "https://openislamicrepo.com/oir-000074",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 3377489,
@@ -35,6 +39,8 @@
   "radd": {
    "version": "1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/1252IbnCabidinDimashqi/1252IbnCabidinDimashqi.RaddMukhtar/1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1",
+   "oir": "oir-006573",
+   "oir_url": "https://openislamicrepo.com/oir-006573",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 23243473,
@@ -50,6 +56,8 @@
   "khalil": {
    "version": "0767KhalilIbnIshaq.MukhtasarKhalil.Shamela0011355-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0767KhalilIbnIshaq/0767KhalilIbnIshaq.MukhtasarKhalil/0767KhalilIbnIshaq.MukhtasarKhalil.Shamela0011355-ara1",
+   "oir": "oir-004678",
+   "oir_url": "https://openislamicrepo.com/oir-004678",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 552601,
@@ -66,6 +74,8 @@
   "sharh_kabir": {
    "version": "1201AhmadDardirAbuBarakat.SharhKabir.JK000193-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/1201AhmadDardirAbuBarakat/1201AhmadDardirAbuBarakat.SharhKabir/1201AhmadDardirAbuBarakat.SharhKabir.JK000193-ara1",
+   "oir": "oir-006411",
+   "oir_url": "https://openislamicrepo.com/oir-006411",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 4540780,
@@ -81,6 +91,8 @@
   "minhaj": {
    "version": "0676Nawawi.MinhajTalibin.Shamela0012096-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0676Nawawi/0676Nawawi.MinhajTalibin/0676Nawawi.MinhajTalibin.Shamela0012096-ara1",
+   "oir": "oir-000088",
+   "oir_url": "https://openislamicrepo.com/oir-000088",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 728025,
@@ -97,6 +109,8 @@
   "tuhfa": {
    "version": "0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0974IbnHajarHaytami/0974IbnHajarHaytami.TuhfatMuhtaj/0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1",
+   "oir": "oir-000115",
+   "oir_url": "https://openislamicrepo.com/oir-000115",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 9790533,
@@ -112,6 +126,8 @@
   "umda": {
    "version": "0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.CumdatFiqh/0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1",
+   "oir": "oir-003469",
+   "oir_url": "https://openislamicrepo.com/oir-003469",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 277959,
@@ -128,6 +144,8 @@
   "kashshaf": {
    "version": "1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/1051IbnYunusBuhutiHanbali/1051IbnYunusBuhutiHanbali.KashshafQinac/1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1",
+   "oir": "oir-006058",
+   "oir_url": "https://openislamicrepo.com/oir-006058",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 10720833,
@@ -142,6 +160,8 @@
   "bidaya": {
    "version": "0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0595IbnRushdHafid/0595IbnRushdHafid.BidayatMujtahid/0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1",
+   "oir": "oir-000075",
+   "oir_url": "https://openislamicrepo.com/oir-000075",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 3034431,
@@ -157,6 +177,8 @@
   "mughni": {
    "version": "0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.Mughni/0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1",
+   "oir": "oir-000078",
+   "oir_url": "https://openislamicrepo.com/oir-000078",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 17874522,
@@ -169,9 +191,28 @@
    "page_markers": 5010,
    "last_page": "10/486"
   },
+  "kharashi": {
+   "version": "1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.Shamela0000091-ara1",
+   "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/1101IbnCabdAllahKharshi/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil/1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.Shamela0000091-ara1",
+   "oir": "oir-006193",
+   "oir_url": "https://openislamicrepo.com/oir-006193",
+   "release": "v2025.1.9",
+   "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
+   "bytes": 18772384,
+   "sha256": "08b634ea8570865481ff8d198e77f50ade6ea38888aa4f888c6fcb992cd92435",
+   "title": "شرح مختصر خليل للخرشي",
+   "author": "محمد بن عبد الله الخرشي المالكي أبو عبد الله (المتوفى: 1101هـ)",
+   "publisher": "دار الفكر للطباعة - بيروت",
+   "edition": "بدون طبعة وبدون تاريخ",
+   "volumes": "8",
+   "page_markers": 2295,
+   "last_page": "8/233"
+  },
   "siyar": {
    "version": "0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1.mARkdown",
    "openiti": "https://github.com/OpenITI/RELEASE/tree/v2025.1.9/data/0748Dhahabi/0748Dhahabi.SiyarAclamNubala/0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1.mARkdown",
+   "oir": "oir-000098",
+   "oir_url": "https://openislamicrepo.com/oir-000098",
    "release": "v2025.1.9",
    "commit": "cfc4157a3cf2054c0888f133970a4eaa3e22e58c",
    "bytes": 21905214,
