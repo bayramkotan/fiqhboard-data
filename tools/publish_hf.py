@@ -52,7 +52,7 @@ def card(repo: Path) -> str:
     texts = _json(repo, "sources/sources.json")["works"]
     n = counts(repo)
     yaml = ["---", "pretty_name: fiqhboard-data", "license: other",
-            "license_name: the data MIT, each book's text under its own licence (see the table)",
+            "license_name: mit-data-cc-by-nc-sa-4.0-texts",
             "language:", "- ar", "- en", "- tr",
             "tags:", "- fiqh", "- islamic-law", "- madhhab", "- hanafi", "- maliki", "- shafii", "- hanbali",
             "- islamic-studies", "- classical-arabic", "- arabic",
