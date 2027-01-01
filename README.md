@@ -15,6 +15,10 @@ fqb validate fiqhboard-data
 fqb config data.folder fiqhboard-data      # the window and the command line now read this clone
 ```
 
+A full copy stands on Hugging Face, the same folders and files:
+[huggingface.co/datasets/fiqhboard/fiqhboard-data](https://huggingface.co/datasets/fiqhboard/fiqhboard-data)
+(made with `python tools/publish_hf.py .` after each push, as the openislamicrepo, openworldrepo and isnady data are).
+
 ## How fiqhboard reads it
 
 Every copy of fiqhboard (0.0.7 and later) downloads this data into its own data folder, as isnady does: from
