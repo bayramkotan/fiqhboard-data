@@ -81,10 +81,11 @@ def card(repo: Path) -> str:
         link = f"[{oid}](https://openislamicrepo.com/{oid})" if oid else "—"
         title = f"{w.get('title', w['id'])} ({w.get('title_ar', '')}), {w.get('author', '')}".replace("|", "/")
         edition = (w.get("edition") or "").replace("|", "/")
-        licence = "CC BY-NC-SA 4.0 (OpenITI)" if w["id"] in texts else "as its source gives"
+        licence = "CC BY-NC-SA 4.0" if w["id"] in texts else "as its source gives"
         head.append(f"| {title} | {SCHOOLS.get(w.get('school'), w.get('school') or '')} | `{w['id']}` | {link} | "
                     f"{edition} | {licence} |")
-    head += ["", "The data itself (the JSON files) is MIT, © Kotan Tech."]
+    head += ["", "The data itself (the JSON files) is MIT, © Kotan Tech. The texts in `sources/` come from openislamicrepo; "
+             "each book's OIR page gives where its text was first published and under which licence."]
     readme = repo / "README.md"
     body = readme.read_text(encoding="utf-8") if readme.exists() else ""
     return "\n".join(yaml + head + ["", "---", "", body])
